@@ -1,0 +1,8 @@
+{
+  "goblin":   {"name": "Гоблин", "hp": 30, "attack": 7, "defense": 2, "xp": 20, "gold": 10},
+  "wolf":     {"name": "Волк", "hp": 38, "attack": 9, "defense": 2, "xp": 28, "gold": 6},
+  "skeleton": {"name": "Скелет", "hp": 55, "attack": 12, "defense": 5, "xp": 45, "gold": 18},
+  "bat":      {"name": "Летучая мышь", "hp": 35, "attack": 11, "defense": 3, "xp": 35, "gold": 12},
+  "orc":      {"name": "Орк", "hp": 90, "attack": 17, "defense": 8, "xp": 80, "gold": 35},
+  "dragon":   {"name": "Древний дракон", "hp": 250, "attack": 26, "defense": 14, "xp": 500, "gold": 500, "boss": true}
+}

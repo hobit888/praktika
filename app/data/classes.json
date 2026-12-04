@@ -1,0 +1,8 @@
+{
+  "warrior": {"name": "Воин", "hp": 120, "mp": 20, "attack": 12, "defense": 6, "crit": 0.10,
+              "skill": {"name": "Мощный удар", "cost": 10, "multiplier": 2.0, "pierce": false}},
+  "mage":    {"name": "Маг", "hp": 80, "mp": 60, "attack": 8, "defense": 3, "crit": 0.10,
+              "skill": {"name": "Огненный шар", "cost": 15, "multiplier": 2.5, "pierce": true}},
+  "rogue":   {"name": "Разбойник", "hp": 95, "mp": 35, "attack": 10, "defense": 4, "crit": 0.30,
+              "skill": {"name": "Удар в спину", "cost": 12, "multiplier": 2.2, "pierce": true}}
+}

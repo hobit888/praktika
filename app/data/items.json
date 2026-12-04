@@ -1,0 +1,23 @@
+{
+  "health_potion":     {"name": "Зелье здоровья", "type": "potion", "effect": "heal_hp", "value": 40, "price": 25, "req_level": 1, "desc": "Лечит 40 HP"},
+  "big_health_potion": {"name": "Большое зелье здоровья", "type": "potion", "effect": "heal_hp", "value": 100, "price": 70, "req_level": 3, "desc": "Лечит 100 HP"},
+  "elixir":            {"name": "Эликсир жизни", "type": "potion", "effect": "heal_hp", "value": 250, "price": 180, "req_level": 5, "desc": "Лечит 250 HP"},
+  "mana_potion":       {"name": "Зелье маны", "type": "potion", "effect": "heal_mp", "value": 30, "price": 30, "req_level": 1, "desc": "Восстанавливает 30 MP"},
+  "big_mana_potion":   {"name": "Большое зелье маны", "type": "potion", "effect": "heal_mp", "value": 70, "price": 80, "req_level": 3, "desc": "Восстанавливает 70 MP"},
+
+  "dagger":        {"name": "Кинжал", "type": "weapon", "bonus": 3, "price": 40, "req_level": 1, "desc": "+3 к атаке"},
+  "iron_sword":    {"name": "Железный меч", "type": "weapon", "bonus": 5, "price": 80, "req_level": 1, "desc": "+5 к атаке"},
+  "mage_staff":    {"name": "Посох мага", "type": "weapon", "bonus": 7, "price": 120, "req_level": 2, "desc": "+7 к атаке"},
+  "mace":          {"name": "Булава", "type": "weapon", "bonus": 8, "price": 140, "req_level": 2, "desc": "+8 к атаке"},
+  "steel_sword":   {"name": "Стальной меч", "type": "weapon", "bonus": 10, "price": 200, "req_level": 3, "desc": "+10 к атаке"},
+  "battle_axe":    {"name": "Боевой топор", "type": "weapon", "bonus": 13, "price": 260, "req_level": 4, "desc": "+13 к атаке"},
+  "knight_sword":  {"name": "Меч рыцаря", "type": "weapon", "bonus": 16, "price": 340, "req_level": 5, "desc": "+16 к атаке"},
+  "flame_blade":   {"name": "Пламенный клинок", "type": "weapon", "bonus": 21, "price": 520, "req_level": 7, "desc": "+21 к атаке"},
+  "dragon_slayer": {"name": "Драконоборец", "type": "weapon", "bonus": 28, "price": 900, "req_level": 9, "desc": "+28 к атаке"},
+
+  "leather_armor": {"name": "Кожаная броня", "type": "armor", "bonus": 3, "price": 60, "req_level": 1, "desc": "+3 к защите"},
+  "chain_armor":   {"name": "Кольчуга", "type": "armor", "bonus": 6, "price": 150, "req_level": 3, "desc": "+6 к защите"},
+  "plate_armor":   {"name": "Железные латы", "type": "armor", "bonus": 10, "price": 260, "req_level": 5, "desc": "+10 к защите"},
+  "mithril_armor": {"name": "Мифриловая кольчуга", "type": "armor", "bonus": 14, "price": 450, "req_level": 7, "desc": "+14 к защите"},
+  "dragon_armor":  {"name": "Доспех дракона", "type": "armor", "bonus": 19, "price": 800, "req_level": 9, "desc": "+19 к защите"}
+}

@@ -1,0 +1,71 @@
+{
+  "village": {
+    "name": "Деревня Эмбер",
+    "desc": "Тихая деревня. Здесь можно отдохнуть и купить снаряжение.",
+    "min_level": 1,
+    "safe": true,
+    "links": [
+      "forest"
+    ],
+    "shop": [
+      "health_potion",
+      "mana_potion",
+      "big_health_potion",
+      "big_mana_potion",
+      "elixir",
+      "dagger",
+      "iron_sword",
+      "mage_staff",
+      "mace",
+      "steel_sword",
+      "battle_axe",
+      "knight_sword",
+      "flame_blade",
+      "dragon_slayer",
+      "leather_armor",
+      "chain_armor",
+      "plate_armor",
+      "mithril_armor",
+      "dragon_armor"
+    ]
+  },
+  "forest": {
+    "name": "Тёмный лес",
+    "desc": "Густой лес, полный гоблинов и волков.",
+    "min_level": 1,
+    "links": [
+      "village",
+      "cave"
+    ],
+    "enemies": [
+      "goblin",
+      "wolf"
+    ]
+  },
+  "cave": {
+    "name": "Пещера теней",
+    "desc": "Сырая пещера. Рекомендуется 3+ уровень.",
+    "min_level": 3,
+    "links": [
+      "forest",
+      "castle"
+    ],
+    "enemies": [
+      "skeleton",
+      "bat"
+    ]
+  },
+  "castle": {
+    "name": "Замок дракона",
+    "desc": "Руины замка. В главном зале спит дракон. Нужен 5+ уровень.",
+    "min_level": 5,
+    "links": [
+      "cave"
+    ],
+    "enemies": [
+      "orc",
+      "skeleton"
+    ],
+    "boss": "dragon"
+  }
+}

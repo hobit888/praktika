@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пепельное королевство — RPG</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>Пепельное королевство</h1>
+    <button id="sound" class="icon" title="Звук">🔇</button>
+  </header>
+
+  <section id="create" hidden>
+    <p class="muted">Создайте героя и победите дракона в замке.</p>
+    <input id="name" maxlength="20" placeholder="Имя героя">
+    <div id="classes"></div>
+    <div id="social-create" class="panel social"></div>
+  </section>
+
+  <section id="game" hidden>
+    <canvas id="screen" width="640" height="320"></canvas>
+    <div id="stats" class="panel"></div>
+    <div id="place"></div>
+    <div id="actions"></div>
+    <div id="log"></div>
+    <div id="social-game" class="panel social"></div>
+    <h3>🎒 Инвентарь</h3>
+    <div id="inventory"></div>
+    <div id="shop"></div>
+    <button id="reset" class="btn-flee">Новая игра</button>
+  </section>
+</main>
+<script src="{{ url_for('static', filename='js/screen.js') }}"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
